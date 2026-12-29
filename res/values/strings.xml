@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UnrealDNS</string>
+    <string name="tile_label">DoT</string>
+    <string name="app_subtitle">Private DNS over TLS</string>
+
+    <!-- Header / sections -->
+    <string name="settings">Settings</string>
+    <string name="private_dns_label">PRIVATE DNS</string>
+    <string name="providers">Providers</string>
+    <string name="ping_label">PING</string>
+    <string name="certificate_label">CERTIFICATE</string>
+    <string name="shizuku_label">SHIZUKU</string>
+
+    <!-- Status card -->
+    <string name="tap_to_turn_on">Tap to turn on</string>
+    <string name="tap_to_turn_off">Tap to turn off</string>
+    <string name="state_off">Off</string>
+    <string name="state_on">On</string>
+    <string name="state_applying">Applying…</string>
+    <string name="state_error">Error</string>
+    <string name="state_unknown">Checking…</string>
+    <string name="state_off_subtitle">Private DNS is disabled.</string>
+    <string name="state_on_subtitle">Active via %1$s</string>
+    <string name="state_automatic_subtitle">Automatic (opportunistic) Private DNS is active.</string>
+    <string name="state_on_generic">Private DNS is enabled.</string>
+    <string name="state_applying_subtitle">Updating Private DNS settings…</string>
+    <string name="state_error_subtitle">Could not update Private DNS. Check Shizuku and try again.</string>
+    <string name="state_unknown_subtitle">No status yet. Tap refresh.</string>
+    <string name="state_off_subtitle_2">Private DNS is off.</string>
+    <string name="pill_off">OFF</string>
+    <string name="pill_active">ACTIVE</string>
+    <string name="pill_applying">APPLYING</string>
+    <string name="pill_error">ERROR</string>
+    <string name="pill_unknown">UNKNOWN</string>
+    <string name="value_dash">—</string>
+    <string name="testing">Testing…</string>
+    <string name="ping_ms">%1$d ms</string>
+    <string name="cert_state_unknown">—</string>
+    <string name="cert_valid_days">Valid · %1$d d</string>
+    <string name="cert_invalid">Invalid</string>
+    <string name="cert_auto">Automatic</string>
+    <string name="test_error_prefix">Test failed: %1$s</string>
+    <string name="test_target">Default: %1$s · %2$s</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_running">Shizuku is not running</string>
+    <string name="shizuku_not_running_hint">Start Shizuku (ADB or root), then tap Retry.</string>
+    <string name="shizuku_retry">Retry connection</string>
+    <string name="shizuku_available_perm">Available · permission required</string>
+    <string name="shizuku_available_perm_hint">Grant Shizuku access to read and change Private DNS.</string>
+    <string name="shizuku_grant">Grant Shizuku permission</string>
+    <string name="shizuku_connected">Connected</string>
+    <string name="shizuku_connected_hint">Shizuku permission granted.</string>
+
+    <!-- Providers -->
+    <string name="providers_hint">Tap the check on a provider to make it the default. If Private DNS is on, it is applied immediately.</string>
+    <string name="check_all">Check all</string>
+    <string name="checking">Checking…</string>
+    <string name="add">Add</string>
+    <string name="import_btn">Import</string>
+    <string name="export_btn">Export</string>
+    <string name="empty_title">No providers yet</string>
+    <string name="empty_message">Add a provider or import a JSON file to get started.</string>
+    <string name="provider_active">ACTIVE</string>
+    <string name="footer_note">Private DNS can only be changed through Shizuku; the tile reads and writes the system settings directly.</string>
+    <string name="no_default">None selected</string>
+
+    <!-- Check results -->
+    <string name="result_checking">Testing…</string>
+    <string name="result_ok">%1$d ms · Cert valid (%2$d d)</string>
+    <string name="result_ok_short">%1$d ms · Valid</string>
+    <string name="result_cert_invalid">Invalid certificate</string>
+    <string name="result_unreachable">Unreachable</string>
+    <string name="result_timeout">Connection timed out</string>
+    <string name="result_dns">Host not found</string>
+    <string name="result_error">Failed: %1$s</string>
+    <string name="toast_check_done">Checked %1$d providers.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_add_title">Add provider</string>
+    <string name="dialog_edit_title">Edit provider</string>
+    <string name="dialog_add_subtitle">Enter a display name and the DoT hostname.</string>
+    <string name="dialog_edit_subtitle">Update the display name or the DoT hostname.</string>
+    <string name="label_name">NAME</string>
+    <string name="label_host">HOST</string>
+    <string name="hint_name">e.g. alpha</string>
+    <string name="hint_host">e.g. dns.example.com</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="delete_title">Delete provider</string>
+    <string name="delete_message">Remove \"%1$s\" (%2$s) from the list?</string>
+    <string name="replace_title">Replace DNS list</string>
+    <string name="replace_message_one">1 provider found in the file. Replace the current list?</string>
+    <string name="replace_message_many">%1$d providers found in the file. Replace the current list?</string>
+    <string name="btn_replace">Replace</string>
+
+    <!-- Toasts and errors -->
+    <string name="toast_shizuku_not_running">Shizuku is not running. Start it first, then try again.</string>
+    <string name="toast_shizuku_already">Shizuku permission is already granted.</string>
+    <string name="toast_perm_failed">Permission request failed: %1$s</string>
+    <string name="toast_perm_granted">Shizuku permission granted.</string>
+    <string name="toast_perm_denied">Shizuku permission denied.</string>
+    <string name="toast_grant_first">Grant Shizuku permission first.</string>
+    <string name="toast_refreshed">Status and connection refreshed.</string>
+    <string name="toast_refresh_failed">Refresh failed: %1$s</string>
+    <string name="toast_provider_updated">Provider updated.</string>
+    <string name="toast_provider_added">Provider added.</string>
+    <string name="toast_provider_deleted">Provider deleted.</string>
+    <string name="toast_exported">DNS list exported.</string>
+    <string name="toast_export_failed">Export failed: %1$s</string>
+    <string name="toast_import_failed">Import failed: %1$s</string>
+    <string name="toast_import_replaced">DNS list replaced.</string>
+    <string name="toast_picker_failed">Could not open file picker: %1$s</string>
+    <string name="file_open_write_failed">Could not open the file for writing.</string>
+    <string name="file_open_failed">Could not open the file.</string>
+    <string name="file_too_large">File is too large.</string>
+    <string name="toast_default_set_off">%1$s is now the default. It will be applied when you turn Private DNS on.</string>
+    <string name="toast_default_set_on">%1$s is now the default and was applied.</string>
+    <string name="toast_default_cleared">Default provider cleared.</string>
+    <string name="toast_default_required">Select a default provider first.</string>
+    <string name="toast_default_not_found">The default provider is not in the list.</string>
+    <string name="toast_applied_on">Private DNS turned on via %1$s.</string>
+    <string name="toast_automatic_on">Private DNS set to automatic.</string>
+    <string name="toast_turned_off">Private DNS turned off.</string>
+    <string name="toast_toggle_failed">Could not toggle Private DNS: %1$s</string>
+    <string name="toast_apply_failed">Could not apply: %1$s</string>
+    <string name="toast_default_apply_failed">Default set to %1$s, but applying failed: %2$s</string>
+
+    <string name="error_name_empty">Provider name cannot be empty.</string>
+    <string name="error_host_empty">Host cannot be empty.</string>
+    <string name="error_host_invalid">Invalid host. Use only letters, digits, \'.\', \'-\', \'_\' and \':\'.</string>
+    <string name="error_name_duplicate">This name is already in use: %1$s</string>
+    <string name="error_host_duplicate">This host is already in use: %1$s</string>
+
+    <string name="err_dns_host_empty">DNS host is empty.</string>
+    <string name="err_not_applied">Settings were not applied (mode=%1$s, specifier=%2$s)</string>
+    <string name="err_not_applied_mode">Settings were not applied (mode=%1$s)</string>
+    <string name="err_command_failed">Command failed (exit %1$d): %2$s</string>
+    <string name="err_assets">Error</string>
+
+    <string name="err_file_empty">File is empty.</string>
+    <string name="err_missing_providers">Missing \"providers\" key in JSON.</string>
+    <string name="err_invalid_json">Invalid JSON: %1$s</string>
+    <string name="err_provider_list_empty">Provider list is empty.</string>
+    <string name="err_item_invalid">Item %1$d is invalid.</string>
+    <string name="err_item_not_object">Item %1$d must be an object.</string>
+    <string name="err_name_empty_item">Provider name for item %1$d is empty.</string>
+    <string name="err_host_empty_item">Host for provider %1$s is empty.</string>
+    <string name="err_host_invalid_named">Invalid host for %1$s: %2$s</string>
+    <string name="err_duplicate_name">Duplicate name: %1$s</string>
+    <string name="err_duplicate_host">Duplicate host: %1$s</string>
+
+    <!-- Tile -->
+    <string name="tile_off">Off</string>
+    <string name="tile_on">On</string>
+    <string name="tile_on_provider">On · %1$s</string>
+    <string name="tile_applying">Applying…</string>
+    <string name="tile_error">Error</string>
+    <string name="tile_checking">Checking…</string>
+    <string name="tile_no_default">No default provider selected</string>
+
+    <!-- Settings -->
+    <string name="language_label">LANGUAGE</string>
+    <string name="language_hint">Follows your phone\'s language by default. You can override it here.</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_english">English</string>
+    <string name="lang_persian">فارسی</string>
+    <string name="manual_label">MANUAL APPLY</string>
+    <string name="manual_hint">Set Private DNS directly, independent of the provider list.</string>
+    <string name="manual_current">Current: %1$s</string>
+    <string name="manual_mode_unavailable">Unavailable</string>
+    <string name="manual_mode_off">Off</string>
+    <string name="manual_mode_opp">Automatic (opportunistic)</string>
+    <string name="manual_mode_host">Hostname · %1$s</string>
+    <string name="manual_host_hint">DoT hostname (e.g. dns.example.com)</string>
+    <string name="btn_apply_host">Apply hostname</string>
+    <string name="btn_apply_auto">Set automatic</string>
+    <string name="btn_turn_off">Turn off</string>
+    <string name="guide_label">GUIDE</string>
+    <string name="guide_how_title">How the app works</string>
+    <string name="guide_how_body">Use the large power button at the top to turn Private DNS on or off. When turning on, the provider marked with a check is applied through Shizuku. If you change the default while Private DNS is already on, the new provider is applied immediately; if it is off, your choice is saved until the next time you turn it on. After connecting, the app measures Ping and verifies the provider\'s TLS certificate. The lightning button tests all providers without changing your current setting.</string>
+    <string name="guide_shizuku_title">What is Shizuku?</string>
+    <string name="guide_shizuku_body">Shizuku lets normal apps use system APIs and shell commands with ADB or root privileges, without needing full root access. This app needs it because Android does not allow ordinary apps to change Private DNS settings (private_dns_mode and private_dns_specifier) directly.</string>
+    <string name="guide_steps_title">How to use Shizuku</string>
+    <string name="guide_steps_body">1. Install Shizuku from the Play Store or its official website.\n2. Start Shizuku on the phone: with root, from the Shizuku app; or from a computer with ADB (pair with wireless debugging and run the start command shown in Shizuku).\n3. Open UnrealDNS and tap \"Grant Shizuku permission\", then allow the request.\n4. Add or import your DNS providers and tap the check on the one you want as default.</string>
+    <string name="settings_footer">UnrealDNS v%1$s</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_refresh">Refresh status and connection</string>
+    <string name="cd_power">Toggle Private DNS</string>
+    <string name="cd_shield">UnrealDNS</string>
+    <string name="cd_edit">Edit provider</string>
+    <string name="cd_default">Set as default provider</string>
+    <string name="cd_check_all">Check all providers</string>
+    <string name="err_shizuku_unavailable">Shizuku is not available.</string>
+    <string name="err_permission_not_granted">Shizuku permission is not granted.</string>
+    <string name="err_service_unavailable">Shizuku service is unavailable.</string>
+    <string name="err_command_start">Could not start the command.</string>
+    <string name="manual_current_loading">Current: …</string>
+    <string name="toast_manual_applied">Applied hostname: %1$s</string>
+    <string name="toast_manual_auto">Private DNS set to automatic.</string>
+    <string name="toast_manual_off">Private DNS turned off.</string>
+    <string name="toast_manual_error">Manual apply failed: %1$s</string>
+    <string name="toast_language_changed">Language updated.</string>
+
+    <!-- Branding -->
+    <string name="branding_title">Branding</string>
+    <string name="branding_about_label">ABOUT THE DEVELOPER</string>
+    <string name="branding_tagline">Private DNS over TLS for Android</string>
+    <string name="branding_developer_label">DEVELOPER</string>
+    <string name="branding_developer_name">Mehdi Chamani</string>
+    <string name="branding_github_label">GITHUB PROFILE</string>
+    <string name="branding_github_value">@mehdichamani</string>
+    <string name="branding_repo_label">PROJECT REPOSITORY</string>
+    <string name="branding_repo_value">mehdichamani/UnrealDNS</string>
+    <string name="branding_open_failed">Could not open the link.</string>
+    <string name="branding_version">Version %1$s</string>
+    <string name="settings_about_label">ABOUT</string>
+    <string name="settings_branding_btn">Developer &amp; branding</string>
+    <string name="branding_license">Open source under the MIT License</string>
+</resources>

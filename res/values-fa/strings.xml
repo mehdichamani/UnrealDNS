@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UnrealDNS</string>
+    <string name="tile_label">DoT</string>
+    <string name="app_subtitle">DNS خصوصی روی TLS</string>
+
+    <!-- Header / sections -->
+    <string name="settings">تنظیمات</string>
+    <string name="private_dns_label">DNS خصوصی</string>
+    <string name="providers">پروایدرها</string>
+    <string name="ping_label">پینگ</string>
+    <string name="certificate_label">گواهی‌نامه</string>
+    <string name="shizuku_label">Shizuku</string>
+
+    <!-- Status card -->
+    <string name="tap_to_turn_on">برای روشن شدن بزن</string>
+    <string name="tap_to_turn_off">برای خاموش شدن بزن</string>
+    <string name="state_off">خاموش</string>
+    <string name="state_on">روشن</string>
+    <string name="state_applying">در حال اعمال…</string>
+    <string name="state_error">خطا</string>
+    <string name="state_unknown">در حال بررسی…</string>
+    <string name="state_off_subtitle">DNS خصوصی خاموش است.</string>
+    <string name="state_on_subtitle">فعال با %1$s</string>
+    <string name="state_automatic_subtitle">DNS خصوصی خودکار (opportunistic) فعال است.</string>
+    <string name="state_on_generic">DNS خصوصی روشن است.</string>
+    <string name="state_applying_subtitle">در حال به‌روزرسانی تنظیمات DNS خصوصی…</string>
+    <string name="state_error_subtitle">اعمال DNS خصوصی ممکن نشد. Shizuku و اتصال را بررسی کن و دوباره تلاش کن.</string>
+    <string name="state_unknown_subtitle">هنوز وضعیتی ثبت نشده. دکمه رفرش را بزن.</string>
+    <string name="state_off_subtitle_2">DNS خصوصی خاموش است.</string>
+    <string name="pill_off">خاموش</string>
+    <string name="pill_active">فعال</string>
+    <string name="pill_applying">در حال اعمال</string>
+    <string name="pill_error">خطا</string>
+    <string name="pill_unknown">نامشخص</string>
+    <string name="value_dash">—</string>
+    <string name="testing">در حال تست…</string>
+    <string name="ping_ms">%1$d میلی‌ثانیه</string>
+    <string name="cert_state_unknown">—</string>
+    <string name="cert_valid_days">معتبر · %1$d روز</string>
+    <string name="cert_invalid">نامعتبر</string>
+    <string name="cert_auto">خودکار</string>
+    <string name="test_error_prefix">خطای تست: %1$s</string>
+    <string name="test_target">پیش‌فرض: %1$s · %2$s</string>
+
+    <!-- Shizuku -->
+    <string name="shizuku_not_running">Shizuku در حال اجرا نیست</string>
+    <string name="shizuku_not_running_hint">Shizuku را (با ADB یا روت) اجرا کن و سپس «تلاش دوباره» را بزن.</string>
+    <string name="shizuku_retry">تلاش دوباره</string>
+    <string name="shizuku_available_perm">در دسترس · نیاز به مجوز</string>
+    <string name="shizuku_available_perm_hint">برای خواندن و تغییر DNS خصوصی، مجوز Shizuku را بده.</string>
+    <string name="shizuku_grant">دادن مجوز Shizuku</string>
+    <string name="shizuku_connected">متصل</string>
+    <string name="shizuku_connected_hint">مجوز Shizuku داده شده است.</string>
+
+    <!-- Providers -->
+    <string name="providers_hint">روی تیک هر پروایدر بزن تا پیش‌فرض شود. اگر DNS خصوصی روشن باشد، همان لحظه اعمال می‌شود.</string>
+    <string name="check_all">تست همه</string>
+    <string name="checking">در حال تست…</string>
+    <string name="add">افزودن</string>
+    <string name="import_btn">ورود</string>
+    <string name="export_btn">خروجی</string>
+    <string name="empty_title">هنوز پروایدری نداری</string>
+    <string name="empty_message">برای شروع یک پروایدر اضافه کن یا فایل JSON را وارد کن.</string>
+    <string name="provider_active">فعال</string>
+    <string name="footer_note">DNS خصوصی فقط از طریق Shizuku قابل تغییر است؛ تایل مستقیماً تنظیمات سیستم را می‌خواند و می‌نویسد.</string>
+    <string name="no_default">انتخاب نشده</string>
+
+    <!-- Check results -->
+    <string name="result_checking">در حال تست…</string>
+    <string name="result_ok">%1$d میلی‌ثانیه · گواهی معتبر (%2$d روز)</string>
+    <string name="result_ok_short">%1$d میلی‌ثانیه · معتبر</string>
+    <string name="result_cert_invalid">گواهی نامعتبر</string>
+    <string name="result_unreachable">در دسترس نیست</string>
+    <string name="result_timeout">اتصال منقضی شد</string>
+    <string name="result_dns">هاست پیدا نشد</string>
+    <string name="result_error">ناموفق: %1$s</string>
+    <string name="toast_check_done">%1$d پروایدر تست شد.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_add_title">افزودن پروایدر</string>
+    <string name="dialog_edit_title">ویرایش پروایدر</string>
+    <string name="dialog_add_subtitle">نام نمایشی و هاست DoT را وارد کن.</string>
+    <string name="dialog_edit_subtitle">نام نمایشی یا هاست DoT را ویرایش کن.</string>
+    <string name="label_name">نام</string>
+    <string name="label_host">هاست</string>
+    <string name="hint_name">مثلاً alpha</string>
+    <string name="hint_host">مثلاً dns.example.com</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_cancel">انصراف</string>
+    <string name="btn_save">ذخیره</string>
+    <string name="delete_title">حذف پروایدر</string>
+    <string name="delete_message">«%1$s» (%2$s) از لیست حذف شود؟</string>
+    <string name="replace_title">جایگزینی لیست DNS</string>
+    <string name="replace_message_one">۱ پروایدر در فایل پیدا شد. لیست فعلی جایگزین شود؟</string>
+    <string name="replace_message_many">%1$d پروایدر در فایل پیدا شد. لیست فعلی جایگزین شود؟</string>
+    <string name="btn_replace">جایگزین کن</string>
+
+    <!-- Toasts and errors -->
+    <string name="toast_shizuku_not_running">Shizuku در حال اجرا نیست. اول آن را اجرا کن و دوباره تلاش کن.</string>
+    <string name="toast_shizuku_already">مجوز Shizuku قبلاً داده شده است.</string>
+    <string name="toast_perm_failed">درخواست مجوز ناموفق بود: %1$s</string>
+    <string name="toast_perm_granted">مجوز Shizuku داده شد.</string>
+    <string name="toast_perm_denied">مجوز Shizuku رد شد.</string>
+    <string name="toast_grant_first">اول مجوز Shizuku را بده.</string>
+    <string name="toast_refreshed">وضعیت و اتصال به‌روز شد.</string>
+    <string name="toast_refresh_failed">به‌روزرسانی ناموفق بود: %1$s</string>
+    <string name="toast_provider_updated">پروایدر ویرایش شد.</string>
+    <string name="toast_provider_added">پروایدر اضافه شد.</string>
+    <string name="toast_provider_deleted">پروایدر حذف شد.</string>
+    <string name="toast_exported">لیست DNS خروجی گرفته شد.</string>
+    <string name="toast_export_failed">خروجی گرفتن ناموفق بود: %1$s</string>
+    <string name="toast_import_failed">ورود ناموفق بود: %1$s</string>
+    <string name="toast_import_replaced">لیست DNS جایگزین شد.</string>
+    <string name="toast_picker_failed">باز کردن انتخابگر فایل ممکن نشد: %1$s</string>
+    <string name="file_open_write_failed">فایل برای نوشتن باز نشد.</string>
+    <string name="file_open_failed">فایل باز نشد.</string>
+    <string name="file_too_large">فایل خیلی بزرگ است.</string>
+    <string name="toast_default_set_off">«%1$s» پیش‌فرض شد. با روشن کردن DNS خصوصی اعمال می‌شود.</string>
+    <string name="toast_default_set_on">«%1$s» پیش‌فرض شد و همین حالا اعمال شد.</string>
+    <string name="toast_default_cleared">پیش‌فرض حذف شد.</string>
+    <string name="toast_default_required">اول یک پروایدر را پیش‌فرض کن.</string>
+    <string name="toast_default_not_found">پروایدر پیش‌فرض در لیست نیست.</string>
+    <string name="toast_applied_on">DNS خصوصی با %1$s روشن شد.</string>
+    <string name="toast_automatic_on">DNS خصوصی روی خودکار تنظیم شد.</string>
+    <string name="toast_turned_off">DNS خصوصی خاموش شد.</string>
+    <string name="toast_toggle_failed">تغییر DNS خصوصی ناموفق بود: %1$s</string>
+    <string name="toast_apply_failed">اعمال ناموفق بود: %1$s</string>
+    <string name="toast_default_apply_failed">«%1$s» پیش‌فرض شد ولی اعمال ناموفق بود: %2$s</string>
+
+    <string name="error_name_empty">نام پروایدر نمی‌تواند خالی باشد.</string>
+    <string name="error_host_empty">هاست نمی‌تواند خالی باشد.</string>
+    <string name="error_host_invalid">هاست نامعتبر است؛ فقط حروف، اعداد و «. - _ :» مجاز است.</string>
+    <string name="error_name_duplicate">این نام قبلاً استفاده شده: %1$s</string>
+    <string name="error_host_duplicate">این هاست قبلاً استفاده شده: %1$s</string>
+
+    <string name="err_dns_host_empty">هاست DNS خالی است.</string>
+    <string name="err_not_applied">تنظیمات اعمال نشد (mode=%1$s, specifier=%2$s)</string>
+    <string name="err_not_applied_mode">تنظیمات اعمال نشد (mode=%1$s)</string>
+    <string name="err_command_failed">دستور با خطا تمام شد (کد %1$d): %2$s</string>
+    <string name="err_assets">خطا</string>
+
+    <string name="err_file_empty">فایل خالی است.</string>
+    <string name="err_missing_providers">کلید providers در JSON پیدا نشد.</string>
+    <string name="err_invalid_json">JSON نامعتبر است: %1$s</string>
+    <string name="err_provider_list_empty">لیست پروایدرها خالی است.</string>
+    <string name="err_item_invalid">آیتم شماره %1$d نامعتبر است.</string>
+    <string name="err_item_not_object">آیتم شماره %1$d باید شیء باشد.</string>
+    <string name="err_name_empty_item">نام پروایدر در آیتم %1$d خالی است.</string>
+    <string name="err_host_empty_item">هاست پروایدر %1$s خالی است.</string>
+    <string name="err_host_invalid_named">هاست نامعتبر برای %1$s: %2$s</string>
+    <string name="err_duplicate_name">نام تکراری: %1$s</string>
+    <string name="err_duplicate_host">هاست تکراری: %1$s</string>
+
+    <!-- Tile -->
+    <string name="tile_off">خاموش</string>
+    <string name="tile_on">روشن</string>
+    <string name="tile_on_provider">روشن · %1$s</string>
+    <string name="tile_applying">در حال اعمال…</string>
+    <string name="tile_error">خطا</string>
+    <string name="tile_checking">در حال بررسی…</string>
+    <string name="tile_no_default">پروایدر پیش‌فرض انتخاب نشده</string>
+
+    <!-- Settings -->
+    <string name="language_label">زبان</string>
+    <string name="language_hint">به‌صورت پیش‌فرض از زبان گوشی پیروی می‌کند؛ می‌توانی اینجا دستی عوضش کنی.</string>
+    <string name="lang_system">پیش‌فرض سیستم</string>
+    <string name="lang_english">English</string>
+    <string name="lang_persian">فارسی</string>
+    <string name="manual_label">اعمال دستی</string>
+    <string name="manual_hint">DNS خصوصی را مستقل از لیست پروایدرها مستقیم تنظیم کن.</string>
+    <string name="manual_current">وضعیت فعلی: %1$s</string>
+    <string name="manual_mode_unavailable">در دسترس نیست</string>
+    <string name="manual_mode_off">خاموش</string>
+    <string name="manual_mode_opp">خودکار (opportunistic)</string>
+    <string name="manual_mode_host">هاست‌نیم · %1$s</string>
+    <string name="manual_host_hint">هاست DoT (مثلاً dns.example.com)</string>
+    <string name="btn_apply_host">اعمال هاست</string>
+    <string name="btn_apply_auto">حالت خودکار</string>
+    <string name="btn_turn_off">خاموش کردن</string>
+    <string name="guide_label">راهنما</string>
+    <string name="guide_how_title">برنامه چطور کار می‌کند</string>
+    <string name="guide_how_body">با دکمه بزرگ بالا، DNS خصوصی را روشن یا خاموش کن. هنگام روشن کردن، پروایدری که کنارش تیک زده‌ای از طریق Shizuku اعمال می‌شود. اگر وقتی DNS خصوصی روشن است پیش‌فرض را عوض کنی، همان لحظه اعمال می‌شود؛ اگر خاموش باشد، انتخاب تو تا روشن کردن بعدی ذخیره می‌ماند. بعد از اتصال، پینگ اندازه‌گیری و گواهی TLS پروایدر بررسی می‌شود. دکمه رعد و برق همه پروایدرها را بدون تغییر تنظیم فعلی تست می‌کند.</string>
+    <string name="guide_shizuku_title">Shizuku چیست؟</string>
+    <string name="guide_shizuku_body">Shizuku به برنامه‌های عادی اجازه می‌دهد با دسترسی ADB یا روت از APIهای سیستم و دستورات شل استفاده کنند، بدون نیاز به روت کامل. این برنامه به آن نیاز دارد چون اندروید اجازه تغییر مستقیم DNS خصوصی (private_dns_mode و private_dns_specifier) را به برنامه‌های معمولی نمی‌دهد.</string>
+    <string name="guide_steps_title">چطور از Shizuku استفاده کنیم</string>
+    <string name="guide_steps_body">۱. Shizuku را از Play Store یا سایت رسمی نصب کن.\n۲. Shizuku را روی گوشی اجرا کن: با روت از خود اپ Shizuku؛ یا از کامپیوتر با ADB (با Wireless debugging جفت شو و دستور شروع را که Shizuku نشان می‌دهد اجرا کن).\n۳. UnrealDNS را باز کن و «دادن مجوز Shizuku» را بزن و درخواست را تأیید کن.\n۴. پروایدرهای DNS را اضافه یا وارد کن و روی تیک پروایدر موردنظر بزن تا پیش‌فرض شود.</string>
+    <string name="settings_footer">UnrealDNS نسخه %1$s</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_settings">تنظیمات</string>
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_refresh">به‌روزرسانی وضعیت و اتصال</string>
+    <string name="cd_power">روشن/خاموش کردن DNS خصوصی</string>
+    <string name="cd_shield">UnrealDNS</string>
+    <string name="cd_edit">ویرایش پروایدر</string>
+    <string name="cd_default">تنظیم به‌عنوان پیش‌فرض</string>
+    <string name="cd_check_all">تست همه پروایدرها</string>
+    <string name="err_shizuku_unavailable">Shizuku در دسترس نیست.</string>
+    <string name="err_permission_not_granted">مجوز Shizuku داده نشده است.</string>
+    <string name="err_service_unavailable">سرویس Shizuku در دسترس نیست.</string>
+    <string name="err_command_start">اجرای دستور ممکن نشد.</string>
+    <string name="manual_current_loading">وضعیت فعلی: …</string>
+    <string name="toast_manual_applied">هاست اعمال شد: %1$s</string>
+    <string name="toast_manual_auto">DNS خصوصی روی خودکار تنظیم شد.</string>
+    <string name="toast_manual_off">DNS خصوصی خاموش شد.</string>
+    <string name="toast_manual_error">اعمال دستی ناموفق بود: %1$s</string>
+    <string name="toast_language_changed">زبان تغییر کرد.</string>
+
+    <!-- Branding -->
+    <string name="branding_title">برندینگ</string>
+    <string name="branding_about_label">درباره توسعه‌دهنده</string>
+    <string name="branding_tagline">DNS خصوصی روی TLS برای اندروید</string>
+    <string name="branding_developer_label">توسعه‌دهنده</string>
+    <string name="branding_developer_name">مهدی چمانی</string>
+    <string name="branding_github_label">پروفایل گیت‌هاب</string>
+    <string name="branding_github_value">@mehdichamani</string>
+    <string name="branding_repo_label">مخزن پروژه</string>
+    <string name="branding_repo_value">mehdichamani/UnrealDNS</string>
+    <string name="branding_open_failed">باز کردن لینک ممکن نشد.</string>
+    <string name="branding_version">نسخه %1$s</string>
+    <string name="settings_about_label">درباره</string>
+    <string name="settings_branding_btn">توسعه‌دهنده و برندینگ</string>
+    <string name="branding_license">متن‌باز تحت مجوز MIT</string>
+</resources>
