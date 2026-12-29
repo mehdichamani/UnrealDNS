@@ -9,7 +9,6 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REMOTE_DIR="${UNREALDNS_REMOTE_DIR:-projects/UnrealDNS}"
-REMOTE_HOME="/data/data/com.termux/files/home"
 INSTALL=0
 HOST_OVERRIDE="${UNREALDNS_HOST:-}"
 
@@ -80,5 +79,5 @@ cat "$ROOT/dist/SHA256SUMS"
 
 if [ "$INSTALL" = "1" ]; then
     echo "==> Installing on phone via rish"
-    ssh "$HOST" "rish -c 'cp $REMOTE_HOME/$REMOTE_DIR/build/UnrealDNS.apk /data/local/tmp/UnrealDNS.apk && cmd package install -r --user 0 /data/local/tmp/UnrealDNS.apk'"
+    ssh "$HOST" "cd '$REMOTE_DIR' && cp build/UnrealDNS.apk /sdcard/Download/UnrealDNS.apk && rish -c 'cp /sdcard/Download/UnrealDNS.apk /data/local/tmp/UnrealDNS.apk && cmd package install -r --user 0 /data/local/tmp/UnrealDNS.apk'"
 fi
