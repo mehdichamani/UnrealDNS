@@ -1,15 +1,38 @@
 # UnrealDNS
 
-Quick Settings tile and standalone manager for Android Private DNS (DNS-over-TLS), using [Shizuku](https://shizuku.rikka.app/) to read and change system settings. It does not depend on Termux or a PC at runtime.
+**One-tap Private DNS (DNS-over-TLS) control for Android.**
+
+UnrealDNS is a small, focused Android app and Quick Settings tile that lets you turn Android's built-in **Private DNS** on and off, switch between DNS-over-TLS providers, and test them — without digging through system settings. It uses [Shizuku](https://shizuku.rikka.app/) to read and change the system setting, and it has no runtime dependency on Termux, ADB, or a PC.
+
+> ### ⚠️ UnrealDNS is **not** a VPN
+> It does **not** create a tunnel, route your traffic, change your IP address, or bypass filtering. It only changes Android's own **Private DNS** setting (`private_dns_mode` / `private_dns_specifier`) to use the encrypted DNS-over-TLS resolver you choose. The large orange On/Off switch is just a familiar power control; everything happens through Android's native Private DNS feature.
+
+## What is it for?
+
+UnrealDNS is for choosing **which DNS resolver** your phone uses, securely and with one tap. Because the traffic itself is not tunnelled, it is lighter than a VPN — and for DNS-related problems it can actually be the better tool:
+
+- **Sometimes better than a VPN:** when the problem is DNS resolution (slow lookups, blocked or tampered responses, ISP DNS hijacking), switching to a trusted DoT resolver fixes it without the overhead of a VPN connection.
+- **Barely any battery impact:** there is no always-on tunnel, no background service, and no packet encryption overhead in the app — Android's native Private DNS does the work, and UnrealDNS only flips a system setting when you ask.
+- **Returns healthy IP addresses:** a clean, trustworthy resolver gives you correct, up-to-date IP addresses for domains instead of stale, poisoned, or hijacked answers, which resolves login, loading, and connectivity issues in some services.
 
 - Package: `io.github.mehdichamani.unrealdns`
 - Developer: [Mehdi Chamani](https://github.com/mehdichamani)
 - Repository: <https://github.com/mehdichamani/UnrealDNS>
 - License: MIT
 
+## Why UnrealDNS?
+
+Android hides Private DNS under Settings → Network & Internet → Private DNS, and changing providers means typing hostnames by hand. UnrealDNS puts it one tap away:
+
+- Flip Private DNS on/off from the Quick Settings shade.
+- Keep a personal list of DoT providers and pick a default with a single tap.
+- See whether the active provider is actually reachable and whether its TLS certificate is valid.
+- Test every saved provider at once before switching.
+- Full English and Persian interface, including RTL layouts.
+
 ## Features
 
-- Orange / Blue / Navy dark theme with a large VPN-style power toggle at the top.
+- Orange / Blue / Navy dark theme with a large power toggle at the top.
 - Bilingual English and Persian UI (follows the phone language by default, with a manual override in Settings). RTL layouts are supported.
 - Quick Settings tile `DoT` with localized states: Off, On · provider, Applying…, Error, Checking….
 - Default provider is chosen with a check button on each provider card (no priority ordering):
@@ -51,7 +74,7 @@ The app stores the provider list and the selected default provider in its own `S
 
 ## Development setup
 
-Development happens on the computer (`~/projects/UnrealDNS`); the phone is used for building and installing because it already has the Termux toolchain and `build/android.jar`. No JDK/Android SDK is installed on the computer.
+Development uses two machines: a computer for editing (source of truth) and an Android phone with Termux for building, since the phone already has the build toolchain and `build/android.jar`. No JDK/Android SDK is needed on the computer.
 
 ```
 computer (source of truth) ──rsync/ssh──▶ phone Termux (~/projects/UnrealDNS)
@@ -60,15 +83,17 @@ computer (source of truth) ──rsync/ssh──▶ phone Termux (~/projects/Unr
                                       build/UnrealDNS.apk
 ```
 
-- SSH hosts from the computer to the phone: `s24-home` (LAN) and `s24-vpn` (WireGuard). `build-remote.sh` tries both automatically.
+- `build-remote.sh` syncs the sources to the phone over SSH/rsync, builds there, and copies the APK back into `dist/`. Use `--host HOST` or `UNREALDNS_HOSTS="host1 host2"` to choose the SSH host(s); both LAN and VPN routes can be listed and the first reachable one is used.
 - `build/android.jar` lives only on the phone and is excluded from sync.
+- Machine-specific paths, SSH hosts, signing keystore location, and personal preferences belong in an optional `AGENTS.local.md` in the repository root (ignored by git); see `AGENTS.md` for the public project rules.
 
 ### Build and install from the computer
 
 ```sh
 ./build-remote.sh              # sync → build on phone → fetch dist/UnrealDNS-vX.Y.Z.apk
 ./build-remote.sh --install    # same, then install/update on the phone via rish
-./build-remote.sh --host s24-vpn
+./build-remote.sh --host HOST
+UNREALDNS_HOSTS="host1 host2" ./build-remote.sh
 ```
 
 On the phone directly (Termux):
@@ -106,7 +131,7 @@ After installing, open **UnrealDNS**, grant Shizuku permission, and add the `DoT
 - `build.sh` — local/CI build script (no Gradle)
 - `build-remote.sh` — sync to phone, build there, fetch APK
 - `.github/workflows/release.yml` — tag-triggered APK release
-- `AGENTS.md` — project rules for developers and AI agents
+- `AGENTS.md` — project rules for developers and AI agents (plus optional local `AGENTS.local.md`)
 
 ## Releases
 
