@@ -34,7 +34,7 @@ Android hides Private DNS under Settings → Network & Internet → Private DNS,
 
 - Orange / Blue / Navy dark theme with a large power toggle at the top.
 - Bilingual English and Persian UI (follows the phone language by default, with a manual override in Settings). RTL layouts are supported.
-- Quick Settings tile `DoT` with localized states: Off, On · provider, Applying…, Error, Checking….
+- Quick Settings tile `DoT` with localized states: Off, On · provider, Applying…, Error, Checking…. Long-pressing the tile opens the app itself instead of the system App info screen.
 - Default provider is chosen with a check button on each provider card (no priority ordering):
   - selecting a default while Private DNS is on applies it immediately;
   - while Private DNS is off, the choice is saved until the next time it is turned on.
