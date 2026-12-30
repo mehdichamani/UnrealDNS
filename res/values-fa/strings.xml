@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">UnrealDNS</string>
     <string name="tile_label">DoT</string>
-    <string name="app_subtitle">DNS خصوصی روی TLS</string>
+    <string name="app_subtitle">استفاده از DNS خصوصی روی TLS</string>
 
     <!-- Header / sections -->
     <string name="settings">تنظیمات</string>
@@ -20,14 +20,14 @@
     <string name="state_applying">در حال اعمال…</string>
     <string name="state_error">خطا</string>
     <string name="state_unknown">در حال بررسی…</string>
-    <string name="state_off_subtitle">DNS خصوصی خاموش است.</string>
+    <string name="state_off_subtitle">حالت DNS خصوصی خاموش است.</string>
     <string name="state_on_subtitle">فعال با %1$s</string>
-    <string name="state_automatic_subtitle">DNS خصوصی خودکار (opportunistic) فعال است.</string>
-    <string name="state_on_generic">DNS خصوصی روشن است.</string>
+    <string name="state_automatic_subtitle">حالت خودکار DNS خصوصی (opportunistic) فعال است.</string>
+    <string name="state_on_generic">حالت DNS خصوصی روشن است.</string>
     <string name="state_applying_subtitle">در حال به‌روزرسانی تنظیمات DNS خصوصی…</string>
     <string name="state_error_subtitle">اعمال DNS خصوصی ممکن نشد. Shizuku و اتصال را بررسی کن و دوباره تلاش کن.</string>
     <string name="state_unknown_subtitle">هنوز وضعیتی ثبت نشده. دکمه رفرش را بزن.</string>
-    <string name="state_off_subtitle_2">DNS خصوصی خاموش است.</string>
+    <string name="state_off_subtitle_2">حالت DNS خصوصی خاموش است.</string>
     <string name="pill_off">خاموش</string>
     <string name="pill_active">فعال</string>
     <string name="pill_applying">در حال اعمال</string>
@@ -44,8 +44,8 @@
     <string name="test_target">پیش‌فرض: %1$s · %2$s</string>
 
     <!-- Shizuku -->
-    <string name="shizuku_not_running">Shizuku در حال اجرا نیست</string>
-    <string name="shizuku_not_running_hint">Shizuku را (با ADB یا روت) اجرا کن و سپس «تلاش دوباره» را بزن.</string>
+    <string name="shizuku_not_running">سرویس Shizuku در حال اجرا نیست</string>
+    <string name="shizuku_not_running_hint">برنامهٔ Shizuku را (با ADB یا روت) اجرا کن و سپس «تلاش دوباره» را بزن.</string>
     <string name="shizuku_retry">تلاش دوباره</string>
     <string name="shizuku_available_perm">در دسترس · نیاز به مجوز</string>
     <string name="shizuku_available_perm_hint">برای خواندن و تغییر DNS خصوصی، مجوز Shizuku را بده.</string>
@@ -63,7 +63,7 @@
     <string name="empty_title">هنوز پروایدری نداری</string>
     <string name="empty_message">برای شروع یک پروایدر اضافه کن یا فایل JSON را وارد کن.</string>
     <string name="provider_active">فعال</string>
-    <string name="footer_note">DNS خصوصی فقط از طریق Shizuku قابل تغییر است؛ تایل مستقیماً تنظیمات سیستم را می‌خواند و می‌نویسد.</string>
+    <string name="footer_note">تغییر DNS خصوصی فقط از طریق Shizuku ممکن است؛ تایل مستقیماً تنظیمات سیستم را می‌خواند و می‌نویسد.</string>
     <string name="no_default">انتخاب نشده</string>
 
     <!-- Check results -->
@@ -90,14 +90,14 @@
     <string name="btn_cancel">انصراف</string>
     <string name="btn_save">ذخیره</string>
     <string name="delete_title">حذف پروایدر</string>
-    <string name="delete_message">«%1$s» (%2$s) از لیست حذف شود؟</string>
+    <string name="delete_message">پروایدر «%1$s» (%2$s) از لیست حذف شود؟</string>
     <string name="replace_title">جایگزینی لیست DNS</string>
     <string name="replace_message_one">۱ پروایدر در فایل پیدا شد. لیست فعلی جایگزین شود؟</string>
     <string name="replace_message_many">%1$d پروایدر در فایل پیدا شد. لیست فعلی جایگزین شود؟</string>
     <string name="btn_replace">جایگزین کن</string>
 
     <!-- Toasts and errors -->
-    <string name="toast_shizuku_not_running">Shizuku در حال اجرا نیست. اول آن را اجرا کن و دوباره تلاش کن.</string>
+    <string name="toast_shizuku_not_running">سرویس Shizuku در حال اجرا نیست. اول آن را اجرا کن و دوباره تلاش کن.</string>
     <string name="toast_shizuku_already">مجوز Shizuku قبلاً داده شده است.</string>
     <string name="toast_perm_failed">درخواست مجوز ناموفق بود: %1$s</string>
     <string name="toast_perm_granted">مجوز Shizuku داده شد.</string>
@@ -116,17 +116,17 @@
     <string name="file_open_write_failed">فایل برای نوشتن باز نشد.</string>
     <string name="file_open_failed">فایل باز نشد.</string>
     <string name="file_too_large">فایل خیلی بزرگ است.</string>
-    <string name="toast_default_set_off">«%1$s» پیش‌فرض شد. با روشن کردن DNS خصوصی اعمال می‌شود.</string>
-    <string name="toast_default_set_on">«%1$s» پیش‌فرض شد و همین حالا اعمال شد.</string>
+    <string name="toast_default_set_off">پروایدر «%1$s» پیش‌فرض شد. با روشن کردن DNS خصوصی اعمال می‌شود.</string>
+    <string name="toast_default_set_on">پروایدر «%1$s» پیش‌فرض شد و همین حالا اعمال شد.</string>
     <string name="toast_default_cleared">پیش‌فرض حذف شد.</string>
     <string name="toast_default_required">اول یک پروایدر را پیش‌فرض کن.</string>
     <string name="toast_default_not_found">پروایدر پیش‌فرض در لیست نیست.</string>
-    <string name="toast_applied_on">DNS خصوصی با %1$s روشن شد.</string>
-    <string name="toast_automatic_on">DNS خصوصی روی خودکار تنظیم شد.</string>
-    <string name="toast_turned_off">DNS خصوصی خاموش شد.</string>
+    <string name="toast_applied_on">حالت DNS خصوصی با %1$s روشن شد.</string>
+    <string name="toast_automatic_on">حالت خودکار DNS خصوصی تنظیم شد.</string>
+    <string name="toast_turned_off">حالت DNS خصوصی خاموش شد.</string>
     <string name="toast_toggle_failed">تغییر DNS خصوصی ناموفق بود: %1$s</string>
     <string name="toast_apply_failed">اعمال ناموفق بود: %1$s</string>
-    <string name="toast_default_apply_failed">«%1$s» پیش‌فرض شد ولی اعمال ناموفق بود: %2$s</string>
+    <string name="toast_default_apply_failed">پروایدر «%1$s» پیش‌فرض شد ولی اعمال ناموفق بود: %2$s</string>
 
     <string name="error_name_empty">نام پروایدر نمی‌تواند خالی باشد.</string>
     <string name="error_host_empty">هاست نمی‌تواند خالی باشد.</string>
@@ -142,7 +142,7 @@
 
     <string name="err_file_empty">فایل خالی است.</string>
     <string name="err_missing_providers">کلید providers در JSON پیدا نشد.</string>
-    <string name="err_invalid_json">JSON نامعتبر است: %1$s</string>
+    <string name="err_invalid_json">فایل JSON نامعتبر است: %1$s</string>
     <string name="err_provider_list_empty">لیست پروایدرها خالی است.</string>
     <string name="err_item_invalid">آیتم شماره %1$d نامعتبر است.</string>
     <string name="err_item_not_object">آیتم شماره %1$d باید شیء باشد.</string>
@@ -168,7 +168,7 @@
     <string name="lang_english">English</string>
     <string name="lang_persian">فارسی</string>
     <string name="manual_label">اعمال دستی</string>
-    <string name="manual_hint">DNS خصوصی را مستقل از لیست پروایدرها مستقیم تنظیم کن.</string>
+    <string name="manual_hint">می‌توانی DNS خصوصی را مستقل از لیست پروایدرها مستقیم تنظیم کنی.</string>
     <string name="manual_current">وضعیت فعلی: %1$s</string>
     <string name="manual_mode_unavailable">در دسترس نیست</string>
     <string name="manual_mode_off">خاموش</string>
@@ -181,11 +181,11 @@
     <string name="guide_label">راهنما</string>
     <string name="guide_how_title">برنامه چطور کار می‌کند</string>
     <string name="guide_how_body">با دکمه بزرگ بالا، DNS خصوصی را روشن یا خاموش کن. هنگام روشن کردن، پروایدری که کنارش تیک زده‌ای از طریق Shizuku اعمال می‌شود. اگر وقتی DNS خصوصی روشن است پیش‌فرض را عوض کنی، همان لحظه اعمال می‌شود؛ اگر خاموش باشد، انتخاب تو تا روشن کردن بعدی ذخیره می‌ماند. بعد از اتصال، پینگ اندازه‌گیری و گواهی TLS پروایدر بررسی می‌شود. دکمه رعد و برق همه پروایدرها را بدون تغییر تنظیم فعلی تست می‌کند.</string>
-    <string name="guide_shizuku_title">Shizuku چیست؟</string>
-    <string name="guide_shizuku_body">Shizuku به برنامه‌های عادی اجازه می‌دهد با دسترسی ADB یا روت از APIهای سیستم و دستورات شل استفاده کنند، بدون نیاز به روت کامل. این برنامه به آن نیاز دارد چون اندروید اجازه تغییر مستقیم DNS خصوصی (private_dns_mode و private_dns_specifier) را به برنامه‌های معمولی نمی‌دهد.</string>
+    <string name="guide_shizuku_title">ابزار Shizuku چیست؟</string>
+    <string name="guide_shizuku_body">ابزار Shizuku به برنامه‌های عادی اجازه می‌دهد با دسترسی ADB یا روت از APIهای سیستم و دستورات شل استفاده کنند، بدون نیاز به روت کامل. این برنامه به آن نیاز دارد چون اندروید اجازه تغییر مستقیم DNS خصوصی (private_dns_mode و private_dns_specifier) را به برنامه‌های معمولی نمی‌دهد.</string>
     <string name="guide_steps_title">چطور از Shizuku استفاده کنیم</string>
-    <string name="guide_steps_body">۱. Shizuku را از Play Store یا سایت رسمی نصب کن.\n۲. Shizuku را روی گوشی اجرا کن: با روت از خود اپ Shizuku؛ یا از کامپیوتر با ADB (با Wireless debugging جفت شو و دستور شروع را که Shizuku نشان می‌دهد اجرا کن).\n۳. UnrealDNS را باز کن و «دادن مجوز Shizuku» را بزن و درخواست را تأیید کن.\n۴. پروایدرهای DNS را اضافه یا وارد کن و روی تیک پروایدر موردنظر بزن تا پیش‌فرض شود.</string>
-    <string name="settings_footer">UnrealDNS نسخه %1$s</string>
+    <string name="guide_steps_body">۱. برنامهٔ Shizuku را از Play Store یا سایت رسمی نصب کن.\n۲. اپ Shizuku را روی گوشی اجرا کن: با روت از خود اپ Shizuku؛ یا از کامپیوتر با ADB (با Wireless debugging جفت شو و دستور شروع را که Shizuku نشان می‌دهد اجرا کن).\n۳. برنامهٔ UnrealDNS را باز کن و «دادن مجوز Shizuku» را بزن و درخواست را تأیید کن.\n۴. پروایدرهای DNS را اضافه یا وارد کن و روی تیک پروایدر موردنظر بزن تا پیش‌فرض شود.</string>
+    <string name="settings_footer">نسخهٔ %1$s از UnrealDNS</string>
 
     <!-- Content descriptions -->
     <string name="cd_settings">تنظیمات</string>
@@ -196,21 +196,21 @@
     <string name="cd_edit">ویرایش پروایدر</string>
     <string name="cd_default">تنظیم به‌عنوان پیش‌فرض</string>
     <string name="cd_check_all">تست همه پروایدرها</string>
-    <string name="err_shizuku_unavailable">Shizuku در دسترس نیست.</string>
+    <string name="err_shizuku_unavailable">سرویس Shizuku در دسترس نیست.</string>
     <string name="err_permission_not_granted">مجوز Shizuku داده نشده است.</string>
     <string name="err_service_unavailable">سرویس Shizuku در دسترس نیست.</string>
     <string name="err_command_start">اجرای دستور ممکن نشد.</string>
     <string name="manual_current_loading">وضعیت فعلی: …</string>
     <string name="toast_manual_applied">هاست اعمال شد: %1$s</string>
-    <string name="toast_manual_auto">DNS خصوصی روی خودکار تنظیم شد.</string>
-    <string name="toast_manual_off">DNS خصوصی خاموش شد.</string>
+    <string name="toast_manual_auto">حالت خودکار DNS خصوصی تنظیم شد.</string>
+    <string name="toast_manual_off">حالت DNS خصوصی خاموش شد.</string>
     <string name="toast_manual_error">اعمال دستی ناموفق بود: %1$s</string>
     <string name="toast_language_changed">زبان تغییر کرد.</string>
 
     <!-- Branding -->
     <string name="branding_title">برندینگ</string>
     <string name="branding_about_label">درباره توسعه‌دهنده</string>
-    <string name="branding_tagline">DNS خصوصی روی TLS برای اندروید</string>
+    <string name="branding_tagline">استفاده از DNS خصوصی روی TLS در اندروید</string>
     <string name="branding_developer_label">توسعه‌دهنده</string>
     <string name="branding_developer_name">مهدی چمانی</string>
     <string name="branding_github_label">پروفایل گیت‌هاب</string>
